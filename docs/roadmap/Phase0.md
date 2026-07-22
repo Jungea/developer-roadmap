@@ -12,7 +12,7 @@
 - [ ] Git 컨벤션 문서화 (`developer-roadmap`에 `docs/conventions.md`)
   - Conventional Commits: `feat:`, `fix:`, `refactor:`, `test:`, `docs:`
   - 브랜치 전략: `feature/기능명`, PR 머지 전 self-review 1회
-- [ ] ADR 템플릿 파일 생성: `developer-roadmap/docs/architecture/adr/template.md`
+- [ ] ADR 템플릿 파일 생성: `templates/adr-template.md`
   - 상태 / 배경 / 검토한 대안 / 결정 / 적용 방법 / 결과 + **한 줄 요약(이력서용)** 필드 포함
 - [ ] 알고리즘: 2588 곱셈
 

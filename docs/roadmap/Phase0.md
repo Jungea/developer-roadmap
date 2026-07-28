@@ -30,7 +30,7 @@
 - [ ] 알고리즘: LeetCode 242. Valid Anagram
 
 ### 07.25 (토) — 로그인 + 상품 등록
-- [ ] 로그인 API (`POST /login`) — 우선 세션 기반으로 단순 구현
+- [ ] 로그인 API (`POST /auth/login`) — 우선 세션 기반으로 단순 구현
   - JWT 전환은 08.05 Security 주차에서 다룰 예정이니 지금은 복잡하게 안 가도 됨
 - [ ] 상품 Entity, 상품 등록 API (`POST /products`)
 - [ ] 알고리즘: LeetCode 88. Merge Sorted Array, (프로그래머스) 완주하지 못한 선수
